@@ -36,6 +36,7 @@ export function Navbar() {
           Contact Me
         </NavLink>
       </div>
+
       <ThemeSwitcher />
     </nav>
   );

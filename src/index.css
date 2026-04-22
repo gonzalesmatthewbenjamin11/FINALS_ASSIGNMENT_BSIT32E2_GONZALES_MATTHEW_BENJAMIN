@@ -4,17 +4,6 @@
   font-weight: 400;
   color-scheme: light;
   color: #1d2939;
-  --bg: linear-gradient(180deg, #fff8ef 0%, #f5fbff 50%, #eef8f2 100%);
-  --surface: rgba(255, 255, 255, 0.88);
-  --surface-strong: #ffffff;
-  --surface-muted: #f7f2eb;
-  --text: #1d2939;
-  --text-soft: #4b5565;
-  --accent: #d97706;
-  --accent-strong: #b45309;
-  --accent-soft: rgba(217, 119, 6, 0.12);
-  --border: rgba(148, 163, 184, 0.28);
-  --shadow: 0 20px 45px rgba(15, 23, 42, 0.08);
   background:
     radial-gradient(circle at top left, rgba(255, 255, 255, 0.8), transparent 30%),
     linear-gradient(180deg, #fff8ef 0%, #f6fbff 50%, #eef6f2 100%);
@@ -406,6 +395,12 @@ img {
   border-radius: 0 18px 18px 0;
 }
 
+.contact-layout {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 1.25rem;
+}
+
 .contact-panel {
   padding: 1.5rem;
 }
@@ -418,6 +413,43 @@ img {
 
 .contact-card + .contact-card {
   margin-top: 0.9rem;
+}
+
+.contact-form {
+  display: grid;
+  gap: 1rem;
+}
+
+.form-field {
+  display: grid;
+  gap: 0.45rem;
+}
+
+.form-field label {
+  font-weight: 700;
+}
+
+.form-field input,
+.form-field textarea {
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 0.95rem 1rem;
+  background: var(--surface-strong);
+  color: var(--text);
+  resize: vertical;
+}
+
+.form-field input:focus,
+.form-field textarea:focus {
+  outline: 2px solid transparent;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 4px var(--accent-soft);
+}
+
+.error-text {
+  color: #b42318;
+  font-size: 0.9rem;
 }
 
 .site-footer {
@@ -433,6 +465,29 @@ img {
   justify-content: space-between;
   gap: 1rem;
   flex-wrap: wrap;
+}
+
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 1.5rem;
+  background: rgba(15, 23, 42, 0.45);
+}
+
+.modal-card {
+  width: min(520px, 100%);
+  padding: 1.5rem;
+  background: var(--surface-strong);
+}
+
+.message-box {
+  padding: 1rem;
+  border-radius: 18px;
+  background: var(--surface-muted);
+  color: var(--text-soft);
+  white-space: pre-wrap;
 }
 
 .empty-state {
@@ -459,7 +514,8 @@ img {
 
   .hero-grid,
   .grid-two,
-  .grid-three {
+  .grid-three,
+  .contact-layout {
     grid-template-columns: 1fr;
   }
 
@@ -476,7 +532,8 @@ img {
   .hero-grid,
   .panel,
   .page-heading,
-  .contact-panel {
+  .contact-panel,
+  .modal-card {
     padding: 1.1rem;
   }
 }
