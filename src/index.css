@@ -128,7 +128,7 @@ img {
 .navbar {
   display: flex;
   align-items: center;
-  justify-content: flex-start;
+  justify-content: space-between;
   gap: 1rem;
   padding: 1rem 1.25rem;
   border: 1px solid var(--border);
@@ -152,7 +152,8 @@ img {
   font-size: 0.9rem;
 }
 
-.nav-links {
+.nav-links,
+.theme-switcher {
   display: flex;
   align-items: center;
   gap: 0.75rem;
@@ -179,6 +180,25 @@ img {
 .nav-link.active {
   background: var(--accent);
   color: #fff;
+}
+
+.theme-switcher button {
+  border: 1px solid var(--border);
+  background: var(--surface-strong);
+  color: var(--text-soft);
+  padding: 0.55rem 0.9rem;
+  border-radius: 999px;
+  cursor: pointer;
+  transition:
+    border-color 0.25s ease,
+    color 0.25s ease,
+    background-color 0.25s ease;
+}
+
+.theme-switcher button.active {
+  background: var(--accent);
+  color: white;
+  border-color: var(--accent);
 }
 
 .page-stack {

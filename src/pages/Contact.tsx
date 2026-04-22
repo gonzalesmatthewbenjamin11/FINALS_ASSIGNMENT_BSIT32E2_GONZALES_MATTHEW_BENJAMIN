@@ -7,7 +7,7 @@ export function Contact() {
       <PageHeading
         eyebrow="Contact Me"
         title="Here are a few basic ways to reach me."
-        description="This page is part of the personal website structure for the finals assignment."
+        description="The theme controls above also affect this page so the whole website keeps a consistent look."
       />
 
       <div className="grid-two">
